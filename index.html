@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Flexbox e outras coisas</title>
+
+</head>
+
+<body>
+    <!-- Seção 0: Block vs Flex -->
+    <h2>0. Display Block vs Display Flex</h2>
+    <div class="controls">
+        <button onclick="setDisplayMode('block')">Display Block</button>
+        <button onclick="setDisplayMode('flex')">Display Flex</button>
+    </div>
+
+    <div id="display-container" class="block-container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+    <!-- Seção 1: Flex Direction -->
+    <h2>1. Direção (flex-direction)</h2>
+    <div class="controls">
+        <button onclick="setFlexDirection('row')">Row</button>
+        <button onclick="setFlexDirection('row-reverse')">Row-Reverse</button>
+        <button onclick="setFlexDirection('column')">Column</button>
+        <button onclick="setFlexDirection('column-reverse')">Column-Reverse</button>
+    </div>
+    <div id="direction-container" class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <!-- Seção 2: Justify Content -->
+    <h2>2. Alinhamento Horizontal (justify-content)</h2>
+    <div class="controls">
+        <button onclick="setJustifyContent('flex-start')">Start</button>
+        <button onclick="setJustifyContent('center')">Center</button>
+        <button onclick="setJustifyContent('space-between')">Space-Between</button>
+        <button onclick="setJustifyContent('space-around')">Space-Around</button>
+        <button onclick="setJustifyContent('space-evenly')">Space-Evenly</button>
+    </div>
+    <div id="justify-container" class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <!-- Seção 3: Align Items -->
+    <h2>3. Alinhamento Vertical (align-items)</h2>
+    <div class="controls">
+        <button onclick="setAlignItems('flex-start')">Start</button>
+        <button onclick="setAlignItems('center')">Center</button>
+        <button onclick="setAlignItems('flex-end')">End</button>
+        <button onclick="setAlignItems('stretch')">Stretch</button>
+    </div>
+    <div id="align-container" class="container" style="height:200px;">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <!-- Seção 4: Flex Wrap -->
+    <h2>4. Quebra de linha (flex-wrap)</h2>
+    <div class="controls">
+        <button onclick="setFlexWrap('nowrap')">No Wrap</button>
+        <button onclick="setFlexWrap('wrap')">Wrap</button>
+        <button onclick="setFlexWrap('wrap-reverse')">Wrap Reverse</button>
+    </div>
+    <div id="wrap-container" class="container" style="width:400px;">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <!-- Seção 5: Box Model -->
+    <h2>5. Box Model (padding, border, margin, width, height)</h2>
+    <div class="controls">
+        <button onclick="changeBoxModel('padding')">Alterar Padding</button>
+        <button onclick="changeBoxModel('border')">Alterar Border</button>
+        <button onclick="changeBoxModel('margin')">Alterar Margin</button>
+        <button onclick="changeBoxModel('size')">Alterar Largura/Altura</button>
+        <button onclick="resetBoxModel()">Resetar</button>
+    </div>
+    <div id="boxmodel-container" class="container">
+        <div class="box">A</div>
+        <div class="box">B</div>
+        <div class="box">C</div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
